@@ -24,7 +24,7 @@ dev.byb.kr/
 | [SET](https://set.byb.kr/) — 보드게임 SET | 🕹️ Game | 2016 |
 | [GORADOS](https://gorados.byb.kr/) — 포켓몬GO 지도(목업) | 📦 Archive | 2017 |
 | [tweet-manager](https://github.com/ybbarng/tweet-manager) — 트윗 관리 앱 | 🧪 Lab | 2026 |
-| [Français Très Facile](https://ftf.byb.kr/) — RFI 프랑스어 학습 | 🧪 Lab | 2026 |
+| [Français Très Facile](https://study-fr.byb.kr/) — RFI 프랑스어 학습 | 🧪 Lab | 2026 |
 | [Claude Buddy Showcase](https://gh.byb.kr/claude-buddy-showcase/) | 📦 Archive | 2026 |
 | [worldcup-2026](./worldcup-2026/) — 데이터로 본 2026 월드컵 | 📦 Archive | 2026 |
 | [와인 아카이브](https://wine.byb.kr/) — 마신 와인 기록·3D 잔·산지 지도 | 🧪 Lab | 2026 |
